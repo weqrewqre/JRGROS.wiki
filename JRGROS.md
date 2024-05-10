@@ -1,5 +1,5 @@
-JRGROS
-EMAILS:[g2324gaac@icloud.com](mailto:g2324gaac@icloud.com)
+# **JFR GROUP：**
+# **contact us:[g2324gaac@icloud.com](mailto:g2324gaac@icloud.com)**
 
 Thank you for downloading and using this app. Hope you can share with your friends, we will continue to optimize the application and improve the user experience.
 Diverse patterns: Choose different pictures to start the game, and each picture may become your observation point.
